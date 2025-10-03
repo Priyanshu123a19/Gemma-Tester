@@ -1,0 +1,14 @@
+faiss-cpu
+groq
+langchain-groq
+pyPDF2
+langchain_google_genai
+langchain
+streamlit
+langchain_community
+python-dotenv
+pypdf
+
+pinecone-client
+pinecone-text
+pinecone-notebooks
